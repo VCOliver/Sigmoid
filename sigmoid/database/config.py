@@ -20,7 +20,7 @@ class DatabaseManager:
             database_url: Database connection URL. If None, uses SQLite in-memory database.
         """
         if database_url is None:
-            database_url = "sqlite:///sigaa_scrapping.db"
+            database_url = "sqlite:///sigmoid.db"
         
         self.engine = create_engine(
             database_url,

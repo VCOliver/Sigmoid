@@ -3,7 +3,7 @@ Tests for Subject model.
 """
 import pytest
 from sqlalchemy.exc import IntegrityError
-from sigaa_scrapping.models import Subject
+from sigmoid.models import Subject
 
 
 class TestSubjectModel:

@@ -1,5 +1,5 @@
 [project]
-name = "sigaa_scrapping"
+name = "sigmoid"
 version = "2.0.0"
 description = "A program to web scrape UnB's SIGAA"
 authors = [
@@ -32,4 +32,4 @@ requires = ["poetry-core>=2.0.0,<3.0.0"]
 build-backend = "poetry.core.masonry.api"
 
 [project.scripts]
-sigscrape = "sigaa_scrapping.__main__:main"
+sigmoid = "sigmoid.__main__:main"

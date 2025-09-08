@@ -4,9 +4,9 @@ Test configuration and fixtures.
 import pytest
 from sqlalchemy import create_engine
 from sqlalchemy.orm import sessionmaker
-from sigaa_scrapping.database import Base, DatabaseManager
-from sigaa_scrapping.models import Subject
-from sigaa_scrapping.repositories import SubjectRepository
+from sigmoid.database import Base, DatabaseManager
+from sigmoid.models import Subject
+from sigmoid.repositories import SubjectRepository
 
 
 @pytest.fixture(scope="function")

@@ -5,8 +5,8 @@ import pytest
 import tempfile
 import os
 from sqlalchemy.exc import OperationalError
-from sigaa_scrapping.database import DatabaseManager
-from sigaa_scrapping.models import Subject
+from sigmoid.database import DatabaseManager
+from sigmoid.models import Subject
 
 
 class TestDatabaseManager:
@@ -127,7 +127,7 @@ class TestDatabaseManager:
         with next(db_manager.get_session()) as session:
             subject = session.query(Subject).filter(Subject.code == "TEST001").first()
             assert subject is not None
-            assert subject.name == "Test Subject"  # Original name, not duplicate
+            assert subject.name == "Test Subject"   # pyright: ignore[reportGeneralTypeIssues]
     
     def test_drop_tables(self):
         """Test dropping all tables."""
